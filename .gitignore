@@ -1,0 +1,27 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environnement
+venv/
+env/
+.venv/
+.env
+
+# Streamlit
+.streamlit/
+
+# Données (ne pas versionner les fichiers scrapés)
+data/
+!data/.gitkeep
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires
+*.tmp
+*.temp
